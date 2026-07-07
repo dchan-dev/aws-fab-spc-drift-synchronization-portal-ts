@@ -1,0 +1,21 @@
+{
+  "name": "aws-fab-spc-drift-synchronization-portal-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AWS Fab SPC Drift Synchronization Portal - TypeScript React advisory CD-SEM SPC/FDC/fleet dashboard",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {}
+}
